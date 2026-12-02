@@ -1,0 +1,547 @@
+{
+ "sections": [
+  {
+   "title": "Daily Specials",
+   "sub": "",
+   "note": "",
+   "items": [
+    {
+     "name": "MON · Half Slab Baby Back Ribs",
+     "price": "$16",
+     "desc": "Served with choice of potato or vegetable."
+    },
+    {
+     "name": "TUE · Half Off ALL Pizzas",
+     "price": "½ off"
+    },
+    {
+     "name": "WED · Taco Platter",
+     "price": "$16",
+     "desc": "Three ground beef tacos. Served with refried beans and rice."
+    },
+    {
+     "name": "WED · Burger & Brew",
+     "price": "$11.99",
+     "desc": "Angus-Prime beef, lettuce, tomato, onion, and pickles. Served with fries and a 12 oz domestic draft or soda. All day long, dine-in only."
+    },
+    {
+     "name": "THU · All You Can Eat Perch",
+     "price": "$20",
+     "desc": "Served with choice of potato or vegetable."
+    },
+    {
+     "name": "SUN · Kids Eat Free",
+     "price": "FREE"
+    }
+   ]
+  },
+  {
+   "title": "Lunch Specials",
+   "sub": "Mon–Fri · 11 AM – 3 PM · No substitutions",
+   "note": "Dine-in only",
+   "items": [
+    {
+     "name": "Steak & Cheese Hoagie",
+     "price": "$14",
+     "desc": "Thinly sliced sirloin steak with provolone cheese served on a hoagie roll. Add mushrooms, onions, or peppers – $0.50 each."
+    },
+    {
+     "name": "Fish & Chips",
+     "price": "$12",
+     "desc": "Two pieces of cod, deep fried. Served with french fries, tartar sauce & lemon."
+    },
+    {
+     "name": "Chicken Fajita Salad",
+     "price": "$12",
+     "desc": "Chargrilled chicken breast, cheddar cheese, lettuce, tomatoes, onion, green and red peppers, served in our house-made taco bowl. Served with sour cream & salsa."
+    },
+    {
+     "name": "Beef Tacos",
+     "price": "$10",
+     "desc": "2 flour tortillas filled with ground beef, lettuce, tomatoes & cheese. Served with chips & salsa."
+    },
+    {
+     "name": "Slider Lunch",
+     "price": "$9",
+     "desc": "Choice of two beef sliders with cheese OR two chicken tender sliders with cheese. Served with french fries."
+    },
+    {
+     "name": "Light Lunch",
+     "price": "$10",
+     "desc": "Chargrilled chicken breast. Served with house vegetables & rice pilaf."
+    }
+   ]
+  },
+  {
+   "title": "Appetizers",
+   "sub": "",
+   "note": "",
+   "items": [
+    {
+     "name": "Combo Platter (enough for two)",
+     "price": "$17",
+     "desc": "Mozzarella sticks, potato skins, chicken strips and Buffalo wings. Served with ranch dressing and sour cream."
+    },
+    {
+     "name": "Pedro's Macho Nachos",
+     "price": "$13",
+     "desc": "Tortilla chips topped with seasoned ground beef, green peppers, onions, tomatoes, jalapeño peppers, melted provolone and mozzarella cheese."
+    },
+    {
+     "name": "Roger's Original Cheese Bread",
+     "price": "$11",
+     "desc": "With garlic and Parmesan cheese. Served with marinara or ranch dressing."
+    },
+    {
+     "name": "Calamari",
+     "price": "$13",
+     "desc": "Lightly seasoned, flash-fried, with sweet roasted red peppers, scallions, and capers in a lemon-butter sauce."
+    },
+    {
+     "name": "Chicken Quesadilla",
+     "price": "$12",
+     "desc": "Warm tortilla filled with charbroiled chicken, green peppers, onions, and Cheddar cheese. Served with salsa and sour cream."
+    },
+    {
+     "name": "Chicken Strips",
+     "price": "$11",
+     "desc": "Breaded deep-fried chicken strips. Served with ranch dressing."
+    },
+    {
+     "name": "Steak Bites",
+     "price": "$16",
+     "desc": "Marinated tenderloin tips, sautéed mushrooms, garlic, Zip sauce, and green onions. Served with warm pita bread. Steak bites are cooked to medium temperature."
+    },
+    {
+     "name": "Crispy Mozzarella Cheese Sticks",
+     "price": "$11",
+     "desc": "Mozzarella cheese, seasoned and deep-fried. Served with marinara or ranch dressing."
+    },
+    {
+     "name": "Baked Jumbo Bavarian Pretzels",
+     "price": "$12",
+     "desc": "Soft pretzels baked until golden brown. Served with beer-cheese dipping sauce. 5 pieces."
+    },
+    {
+     "name": "Saganaki (OPA!)",
+     "price": "$12",
+     "desc": "Kasseri cheese flamed at your table with brandy and served with warm pita bread."
+    },
+    {
+     "name": "Fried Dill Pickles",
+     "price": "$11",
+     "desc": "Crunchy pickles, lightly breaded, deep-fried, and served with ranch dressing."
+    },
+    {
+     "name": "Spinach Artichoke Dip",
+     "price": "$11",
+     "desc": "A blend of chopped spinach, artichoke hearts, garlic, Parmesan, and cream cheese. Served with warm pita bread."
+    }
+   ]
+  },
+  {
+   "title": "Wings",
+   "sub": "Served with a side of ranch or blue cheese dressing",
+   "note": "Roger's signature sauces: Mango Habanero, Spicy Honey, Hot Sauce, Asian Glaze, BBQ, Garlic Parmesan, Jack Daniel's Sauce, Teriyaki",
+   "items": [
+    {
+     "name": "Traditional Buffalo Wings",
+     "price": "$14",
+     "desc": "9 wings fried until golden crispy."
+    },
+    {
+     "name": "Beer-Battered Boneless Wings",
+     "price": "$13",
+     "desc": "Tender white meat chicken breast, hand-cut, and beer-battered."
+    }
+   ]
+  },
+  {
+   "title": "Flatbreads",
+   "sub": "",
+   "note": "",
+   "items": [
+    {
+     "name": "Pepperoni",
+     "price": "$13",
+     "desc": "Pepperoni, mozzarella and provolone cheese, and pizza sauce."
+    },
+    {
+     "name": "Hot Honey",
+     "price": "$13",
+     "desc": "Ham, pineapple, mozzarella cheese and jalapeño drizzled with hot honey."
+    },
+    {
+     "name": "Margherita",
+     "price": "$12",
+     "desc": "Fresh basil, roasted garlic, and tomatoes topped with extra virgin olive oil and covered with mozzarella cheese."
+    },
+    {
+     "name": "Chicken Bacon Ranch",
+     "price": "$13",
+     "desc": "Crispy flatbread topped with grilled chicken, bacon bits, spinach, mozzarella cheese, and drizzled with ranch dressing."
+    }
+   ]
+  },
+  {
+   "title": "Salads",
+   "sub": "",
+   "note": "",
+   "items": [
+    {
+     "name": "Chicken & Cherry Salad",
+     "price": "$15",
+     "desc": "Charbroiled chicken, spinach, red onion, sundried cherries and crumbled bleu cheese. Served with raspberry vinaigrette dressing."
+    },
+    {
+     "name": "Cobb Salad",
+     "price": "$14",
+     "desc": "Charbroiled chicken, bacon, Cheddar cheese, crumbled bleu cheese, black olives, diced tomatoes, and a hard-boiled egg with choice of dressing."
+    },
+    {
+     "name": "Walnut Chicken Salad",
+     "price": "$14",
+     "desc": "Mixed greens topped with walnut encrusted boneless chicken breast, dried sweet cherries, Mandarin oranges, and red onions. Served with raspberry vinaigrette dressing."
+    },
+    {
+     "name": "Antipasto Salad",
+     "price": "$14",
+     "desc": "Crisp lettuce with salami, ham, provolone cheese, red onions, black olives, tomatoes, and pepperoncini. Served with Italian dressing. Party size (serves 4–6) – $19"
+    },
+    {
+     "name": "Chicken Caesar Salad",
+     "price": "$13",
+     "desc": "Romaine topped with charbroiled chicken breast, Parmesan cheese, and croutons with house made Caesar dressing. Substitute salmon – add $3"
+    }
+   ]
+  },
+  {
+   "title": "Soups",
+   "sub": "",
+   "note": "",
+   "items": [
+    {
+     "name": "Baked French Onion Soup",
+     "price": "$5",
+     "desc": "Sautéed onions simmered in a rich broth laced with a little sherry, topped with toasted croutons and melted mozzarella cheese."
+    },
+    {
+     "name": "Joaquin's Chicken Tortilla Soup",
+     "price": "$5",
+     "desc": "A rich chicken stock topped with tortilla strips, Cheddar cheese, and sprinkled with green onions."
+    }
+   ]
+  },
+  {
+   "title": "Entrées",
+   "sub": "Served with hot bread sticks and choice of salad or coleslaw",
+   "note": "",
+   "items": [
+    {
+     "name": "Stuffed Meat Loaf",
+     "price": "$17",
+     "desc": "A blend of ground pork and beef stuffed with Cheddar cheese and bacon. Served over garlic mashed potatoes with gravy and house vegetable."
+    },
+    {
+     "name": "Fish and Chips",
+     "price": "$17",
+     "desc": "Lightly beer-battered Atlantic cod, deep-fried, and served with French fries and tartar sauce."
+    },
+    {
+     "name": "Power Bowl",
+     "price": "$16",
+     "desc": "Charbroiled chicken, broccoli, red cabbage, onion, green peppers, red peppers, and shredded carrots served over seasoned rice. Served with choice of teriyaki or chili sauce. Substitute tenderloin tips – add $2"
+    },
+    {
+     "name": "Atlantic Salmon",
+     "price": "$19",
+     "desc": "Oven-roasted with your choice of Jack Daniel's sauce or Asian glaze. Served with choice of potato and house vegetable."
+    },
+    {
+     "name": "Sizzling Chicken Fajitas",
+     "price": "$16",
+     "desc": "Charbroiled chicken breast with green peppers, red peppers, and sautéed onions. Served with rice, tortillas, Cheddar cheese, lettuce, tomato, sour cream, and salsa. Substitute steak – add $2"
+    },
+    {
+     "name": "Walnut Chicken Dinner",
+     "price": "$16",
+     "desc": "Pan-seared chicken breast, encrusted with ground walnuts, and oven-roasted in our hazelnut sauce. Served over mashed potatoes with peppers, red onions, sesame seeds, and topped with fried onion straws."
+    },
+    {
+     "name": "Lake Perch",
+     "price": "$20",
+     "desc": "Fresh perch fillets, lightly floured, and flash-fried. Served with choice of potato and house vegetable."
+    },
+    {
+     "name": "Hickory-Smoked BBQ Baby-Back Ribs",
+     "price": "Full $24 / Half $18",
+     "desc": "Lean, meaty baby-back ribs basted with BBQ sauce and served with choice of potato and house vegetable."
+    },
+    {
+     "name": "Baked Gnocchi",
+     "price": "$16",
+     "desc": "Italian potato dumplings with Palomino sauce, basil, shredded Parmesan cheese baked until golden. Add charbroiled chicken breast – add $3"
+    },
+    {
+     "name": "Chicken Fettuccine",
+     "price": "$17",
+     "desc": "Charbroiled chicken breast tossed in choice of Alfredo or marinara sauce."
+    },
+    {
+     "name": "Twisted Mac & Cheese",
+     "price": "$17",
+     "desc": "Charbroiled chicken with twisted Cavatappi pasta, tossed in a velvety three-cheese sauce with garlic, roasted red peppers, and breadcrumbs."
+    }
+   ]
+  },
+  {
+   "title": "Wraps & Sandwiches",
+   "sub": "Served with French fries",
+   "note": "",
+   "items": [
+    {
+     "name": "Chicken Fajita Wrap",
+     "price": "$12",
+     "desc": "Charbroiled chicken breast with green peppers, red peppers, lettuce, tomato, sautéed onions, and shredded Cheddar cheese. Substitute steak – add $2"
+    },
+    {
+     "name": "Italian Focaccia Sandwich",
+     "price": "$13",
+     "desc": "Fluffy Italian focaccia bread layered with ham, salami, provolone, pepperoni, yellow peppers, red onion, lettuce, and tomato drizzled with Italian dressing."
+    },
+    {
+     "name": "Fish Tacos",
+     "price": "$13",
+     "desc": "Three flour tortillas filled with deep-fried tilapia, lime-mayo cabbage blend, and pico de gallo."
+    },
+    {
+     "name": "Roger's Reuben",
+     "price": "$14",
+     "desc": "Choose turkey or corned beef and then sauerkraut or coleslaw on grilled marble rye bread with Swiss cheese and Thousand Island dressing."
+    },
+    {
+     "name": "Chicken Pretzel BLT",
+     "price": "$14",
+     "desc": "Charbroiled chicken breast topped with Cheddar cheese, bacon, lettuce, tomato, and mayo. Served on a pretzel bun."
+    },
+    {
+     "name": "Roger's Club Sandwich",
+     "price": "$14",
+     "desc": "Triple decker on white or wheat toast with ham, bacon, turkey, lettuce, tomato, mayo, and American cheese."
+    },
+    {
+     "name": "Roger's Spicy Crispy Chicken Sandwich",
+     "price": "$12",
+     "desc": "Boneless chicken breast, beer battered, and deep-fried. Served on a toasted brioche bun with spicy mayo and pickle chips."
+    },
+    {
+     "name": "Crispy Chicken Pita",
+     "price": "$12",
+     "desc": "Crispy chicken tenders, lettuce, tomato, mayo, and American cheese rolled in a warm pita."
+    }
+   ]
+  },
+  {
+   "title": "Hand-Tossed Pizza",
+   "sub": "Individual · Small · Large",
+   "note": "Any small traditional pizza is available with gluten-free dough – add $3",
+   "items": [
+    {
+     "name": "Meat Lover's",
+     "price": "I $10 · S $18 · L $21",
+     "desc": "A blend of mozzarella and provolone cheese, loaded with ham, Italian sausage, bacon, and pepperoni."
+    },
+    {
+     "name": "Firehouse",
+     "price": "I $10 · S $18 · L $21",
+     "desc": "Mozzarella and provolone cheese, pepperoni, regular and spicy Italian sausage, red onions, tomatoes, and oregano."
+    },
+    {
+     "name": "BLT",
+     "price": "I $10 · S $18 · L $21",
+     "desc": "Smokey bacon, mozzarella cheese, shredded lettuce, sweet tomatoes, and mayonnaise."
+    },
+    {
+     "name": "Buffalo Chicken",
+     "price": "I $10 · S $16 · L $19",
+     "desc": "Mozzarella and provolone cheese, chicken, bacon, red onions, ranch dressing, and Buffalo sauce."
+    },
+    {
+     "name": "Hawaiian",
+     "price": "I $10 · S $16 · L $19",
+     "desc": "A blend of mozzarella and provolone cheese, ham, bacon, pineapple, cilantro, and sweet & spicy BBQ sauce."
+    }
+   ]
+  },
+  {
+   "title": "Chicago Deep Dish Pizza",
+   "sub": "Individual · Small · Large",
+   "note": "",
+   "items": [
+    {
+     "name": "Meat Lover's",
+     "price": "I $10 · S $19 · L $23",
+     "desc": "A blend of mozzarella and provolone cheese loaded with ham, Italian sausage, bacon, and pepperoni."
+    },
+    {
+     "name": "Roger's Favorite",
+     "price": "I $10 · S $19 · L $23",
+     "desc": "Mozzarella and provolone cheese, Italian sausage, mushrooms, onions, and green peppers."
+    },
+    {
+     "name": "Shroom",
+     "price": "I $10 · S $17 · L $20",
+     "desc": "Mushrooms, spinach, a blend of mozzarella and provolone cheese, and roasted garlic."
+    },
+    {
+     "name": "Primo Pepperoni",
+     "price": "I $10 · S $19 · L $23",
+     "desc": "Mozzarella and provolone cheese, double pepperoni, and tomatoes."
+    },
+    {
+     "name": "Sausage Supreme",
+     "price": "I $10 · S $19 · L $23",
+     "desc": "Mozzarella and provolone cheese, pepperoni, Italian sausage, green peppers, red peppers, and mushrooms."
+    },
+    {
+     "name": "Spinach Margherita",
+     "price": "I $10 · S $17 · L $20",
+     "desc": "Fresh spinach, herb tomato sauce, roasted garlic, tomatoes, mozzarella and provolone cheese, and extra virgin olive oil."
+    }
+   ]
+  },
+  {
+   "title": "Build Your Own Pizza",
+   "sub": "Start with your favorite cheese & sauce pizza",
+   "note": "",
+   "items": [
+    {
+     "name": "Each additional topping",
+     "price": "I $0.75 · S $1.50 · L $2",
+     "desc": "Veggies: black olives, broccoli, green olives, spinach, tomatoes, jalapeño, mushrooms, onions, pepperoncini, pineapple, roasted red peppers, green peppers, yellow peppers. Meat: anchovies, bacon, ground beef, ham, Italian sausage, pepperoni. Cheese: extra cheese."
+    }
+   ]
+  },
+  {
+   "title": "Calzones",
+   "sub": "",
+   "note": "",
+   "items": [
+    {
+     "name": "Chicken & Broccoli",
+     "price": "$15",
+     "desc": "Charbroiled chicken, broccoli, mushrooms, onions and mozzarella cheese topped with creamy Alfredo sauce."
+    },
+    {
+     "name": "The Italian Classic",
+     "price": "$13",
+     "desc": "Ham, salami, mozzarella cheese, onions, tomatoes, and yellow peppers. Served with a side of Italian dressing."
+    },
+    {
+     "name": "Mega Meat",
+     "price": "$14",
+     "desc": "Provolone and mozzarella cheese, Italian sausage, ham, bacon, and pepperoni. Served with a side of marinara sauce."
+    },
+    {
+     "name": "The Godfather",
+     "price": "$14",
+     "desc": "Italian sausage, pepperoni, bacon, mushrooms, onions, green peppers, black olives, and mozzarella cheese. Served with a side of marinara sauce."
+    }
+   ]
+  },
+  {
+   "title": "Burgers",
+   "sub": "100% Angus-Prime beef, served with French fries",
+   "note": "",
+   "items": [
+    {
+     "name": "Jack Daniel's Burger",
+     "price": "$14",
+     "desc": "Cheddar cheese, crunchy bacon, lettuce, tomato, fried onion straws, and flavorful Jack Daniel's Sauce."
+    },
+    {
+     "name": "The Big Daddy",
+     "price": "$15",
+     "desc": "Cheddar, Swiss and American cheese, crispy bacon, green peppers, sautéed mushrooms and onions."
+    },
+    {
+     "name": "Classic Patty Melt",
+     "price": "$13",
+     "desc": "Juicy burger with sautéed onions and Swiss cheese served on grilled rye."
+    },
+    {
+     "name": "Shroom Burger",
+     "price": "$13",
+     "desc": "Loaded with sautéed mushrooms, Swiss cheese, lettuce, tomato, and onion."
+    },
+    {
+     "name": "Pretzel Burger",
+     "price": "$15",
+     "desc": "Cheddar cheese, bacon, lettuce, tomato, and onion on a tasty pretzel bun."
+    },
+    {
+     "name": "House Burger",
+     "price": "$12",
+     "desc": "Lettuce, tomato, and onion. Add cheese – $0.60 · Add bacon – $1"
+    }
+   ]
+  },
+  {
+   "title": "Sides",
+   "sub": "",
+   "note": "",
+   "items": [
+    {
+     "name": "Mac and Cheese",
+     "price": "$6"
+    },
+    {
+     "name": "Seasoned Fries",
+     "price": "$5"
+    },
+    {
+     "name": "French Fries",
+     "price": "$4"
+    },
+    {
+     "name": "Garlic Mashed Potatoes",
+     "price": "$5"
+    },
+    {
+     "name": "House Vegetable",
+     "price": "$4"
+    },
+    {
+     "name": "Coleslaw",
+     "price": "$4"
+    },
+    {
+     "name": "Rice",
+     "price": "$4"
+    }
+   ]
+  },
+  {
+   "title": "Dessert",
+   "sub": "",
+   "note": "",
+   "items": [
+    {
+     "name": "Funnel Cake Fries",
+     "price": "$9",
+     "desc": "Fried crispy on the outside with a warm fluffy inside. Dusted with powdered sugar and served with a side of chocolate dipping sauce."
+    },
+    {
+     "name": "Chocolate Fudge Lava Cake",
+     "price": "$7",
+     "desc": "Chocolate cake with a warm fudge center, topped with chocolate sauce and whipped cream."
+    },
+    {
+     "name": "Ice Cream Cookie",
+     "price": "$6",
+     "desc": "Vanilla ice cream between two warm chocolate chip cookies, topped with chocolate sauce and whipped cream."
+    }
+   ]
+  }
+ ]
+}
